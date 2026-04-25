@@ -1,0 +1,4 @@
+interface:
+  display_name: "SDLC Planner"
+  short_description: "Turn a design into an execution backlog"
+  default_prompt: "Use $sdlc-planner to create an ordered backlog for the active feature."

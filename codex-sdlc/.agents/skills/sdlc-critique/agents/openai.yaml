@@ -1,0 +1,4 @@
+interface:
+  display_name: "SDLC Critique"
+  short_description: "Challenge a design before coding starts"
+  default_prompt: "Use $sdlc-critique to review the current design and append a structured critique."

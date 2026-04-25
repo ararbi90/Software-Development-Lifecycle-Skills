@@ -1,0 +1,4 @@
+interface:
+  display_name: "SDLC Tech Research"
+  short_description: "Research technical options and trade-offs"
+  default_prompt: "Use $sdlc-researcher-tech to compare technical options for the current feature."

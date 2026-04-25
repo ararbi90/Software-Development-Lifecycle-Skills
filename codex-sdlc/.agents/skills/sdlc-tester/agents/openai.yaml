@@ -1,0 +1,4 @@
+interface:
+  display_name: "SDLC Tester"
+  short_description: "Write and run tests for current work"
+  default_prompt: "Use $sdlc-tester to add and run tests for the current SDLC task."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "SDLC Coder"
+  short_description: "Implement one approved backlog task"
+  default_prompt: "Use $sdlc-coder to write pseudocode and implement the next approved backlog task."

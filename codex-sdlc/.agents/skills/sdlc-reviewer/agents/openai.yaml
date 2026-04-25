@@ -1,0 +1,4 @@
+interface:
+  display_name: "SDLC Reviewer"
+  short_description: "Review implementation against design and risks"
+  default_prompt: "Use $sdlc-reviewer to review the current SDLC implementation and write review findings."

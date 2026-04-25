@@ -1,0 +1,4 @@
+interface:
+  display_name: "SDLC Market Research"
+  short_description: "Research user and competitive questions"
+  default_prompt: "Use $sdlc-researcher-market to investigate product or competitive questions for the current feature."

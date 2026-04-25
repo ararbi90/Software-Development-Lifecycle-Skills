@@ -1,0 +1,4 @@
+interface:
+  display_name: "SDLC PM"
+  short_description: "Discover and write feature requirements"
+  default_prompt: "Use $sdlc-pm to gather requirements and write a clean requirements.md for the active feature."

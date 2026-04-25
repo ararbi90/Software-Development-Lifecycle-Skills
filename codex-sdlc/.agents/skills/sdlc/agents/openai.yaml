@@ -1,0 +1,4 @@
+interface:
+  display_name: "SDLC"
+  short_description: "Run a gated, resumable software delivery workflow"
+  default_prompt: "Use $sdlc to run or resume a feature through a gated SDLC workflow with persisted artifacts."

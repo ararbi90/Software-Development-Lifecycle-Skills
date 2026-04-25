@@ -1,0 +1,4 @@
+interface:
+  display_name: "SDLC Architect"
+  short_description: "Design an implementable feature architecture"
+  default_prompt: "Use $sdlc-architect to produce or revise the design document for the active feature."

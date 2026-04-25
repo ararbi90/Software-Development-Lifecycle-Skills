@@ -1,0 +1,4 @@
+interface:
+  display_name: "SDLC Status"
+  short_description: "Summarize stage, blockers, and next action"
+  default_prompt: "Use $sdlc-status to summarize the active feature's current SDLC state."
